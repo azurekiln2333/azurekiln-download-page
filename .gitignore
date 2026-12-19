@@ -3,3 +3,19 @@ dist/
 .logs/
 .env
 .DS_Store
+
+# Local agent runtime state
+.claude/settings.local.json
+.pi/sessions/
+.codex/sessions/
+
+# Unused agent platform directories (only Codex/.agents, Claude/.claude, Antigravity/.agent, and Pi/.pi are tracked)
+.codebuddy/
+.cursor/
+.dsh/
+.gemini/
+.kilocode/
+.kiro/
+.qoder/
+.trae/
+.zcode/
