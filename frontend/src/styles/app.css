@@ -1,0 +1,39 @@
+/*
+ * AzureKilnShare — global app-level styles.
+ *
+ * Only light-weight, layout-adjacent rules live here. Every color comes from
+ * the @azurekiln/webui `--ak-*` token set so light/dark themes follow the
+ * design system automatically; component defaults are never overridden.
+ */
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+/*
+ * Cloud-drive icons: either a provider <img> or the CSS mask pack.
+ * Defaults to 20px and adapts to its container: any wrapper can grow it by
+ * setting `--ak-app-icon-size`, and it never overflows the box it sits in.
+ */
+.ak-app-icon-img {
+  width: var(--ak-app-icon-size, 20px);
+  height: var(--ak-app-icon-size, 20px);
+  max-width: 100%;
+  max-height: 100%;
+  flex: none;
+  object-fit: contain;
+  vertical-align: middle;
+}
