@@ -1,5 +1,5 @@
-# Developer identity (local only)
-.developer
+# Developer identity is versioned by the repository owner's request.
+!.developer
 
 # Current task pointer (each dev works on different task)
 .current-task
