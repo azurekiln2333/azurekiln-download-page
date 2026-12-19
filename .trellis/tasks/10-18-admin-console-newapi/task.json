@@ -1,0 +1,31 @@
+{
+  "id": "admin-console-newapi",
+  "name": "admin-console-newapi",
+  "title": "Admin console New API style rebuild",
+  "description": "Rebuild the admin dashboard UI after New API layout (0.5rem radius, animated collapsible sidebar, top-right account menu) keeping Azure Stream colors, plus multi admin token management",
+  "status": "planning",
+  "dev_type": null,
+  "scope": null,
+  "package": null,
+  "priority": "P2",
+  "creator": "lichengyu",
+  "assignee": "lichengyu",
+  "createdAt": "2026-10-18",
+  "completedAt": null,
+  "branch": null,
+  "base_branch": "master",
+  "worktree_path": null,
+  "commit": null,
+  "pr_url": null,
+  "subtasks": [],
+  "children": [
+    "10-18-admin-tokens-api",
+    "10-18-admin-pages-migration",
+    "10-18-admin-layout-skeleton",
+    "10-18-admin-tokens-page-check"
+  ],
+  "parent": null,
+  "relatedFiles": [],
+  "notes": "",
+  "meta": {}
+}
