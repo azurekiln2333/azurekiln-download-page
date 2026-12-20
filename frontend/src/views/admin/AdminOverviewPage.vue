@@ -38,7 +38,7 @@
       </div>
     </section>
 
-    <section class="ak-card">
+    <section class="ak-card overview-recent">
       <div class="ak-card-head">
         <div class="overview-card-title">
           <h2 class="ak-card-title">最近动态</h2>
@@ -133,7 +133,6 @@ function formatNumber(value) {
   gap: 14px;
   min-width: 0;
 }
-
 .overview-stats {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

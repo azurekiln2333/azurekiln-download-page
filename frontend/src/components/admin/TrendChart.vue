@@ -72,29 +72,27 @@ const ariaLabel = computed(() => {
 
 .trend {
   display: flex;
-  align-items: flex-end;
+  align-items: stretch;
   gap: 6px;
   height: 168px;
   min-width: 0;
-  padding: 8px 2px 0;
+  padding: 4px 2px 0;
 }
 
 .trend-bar {
-  display: flex;
-  flex: 1 1 0;
-  flex-direction: column;
-  align-items: center;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
   gap: 6px;
+  flex: 1 1 0;
   min-width: 0;
   height: 100%;
-  justify-content: flex-end;
 }
 
 .trend-stack {
   display: flex;
-  flex: 1 1 auto;
   flex-direction: column;
   justify-content: flex-end;
+  justify-self: center;
   width: 100%;
   max-width: 34px;
   min-height: 0;
@@ -127,6 +125,7 @@ const ariaLabel = computed(() => {
   font-size: 10.5px;
   font-variant-numeric: tabular-nums;
   line-height: 1;
+  text-align: center;
   white-space: nowrap;
 }
 
