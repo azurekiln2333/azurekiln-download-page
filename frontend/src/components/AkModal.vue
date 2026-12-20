@@ -12,6 +12,9 @@ const props = defineProps({
 
 const emit = defineEmits(["close"]);
 
+let openLockCount = 0;
+let locked = false;
+
 function requestClose() {
   emit("close");
 }
@@ -33,13 +36,25 @@ function onBackdropPointer(event) {
 }
 
 function lockScroll() {
+  if (locked) {
+    return;
+  }
+  locked = true;
+  openLockCount += 1;
   document.documentElement.classList.add("ak-modal-open");
   window.addEventListener("keydown", onKeydown);
 }
 
 function unlockScroll() {
-  document.documentElement.classList.remove("ak-modal-open");
+  if (!locked) {
+    return;
+  }
+  locked = false;
+  openLockCount = Math.max(0, openLockCount - 1);
   window.removeEventListener("keydown", onKeydown);
+  if (openLockCount === 0) {
+    document.documentElement.classList.remove("ak-modal-open");
+  }
 }
 
 watch(

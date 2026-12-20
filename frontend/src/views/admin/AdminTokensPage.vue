@@ -77,6 +77,9 @@ function createdLabel(token) {
 }
 
 function lastUsedLabel(token) {
+  if (token?.lastUsedLabel) {
+    return token.lastUsedLabel;
+  }
   if (token.lastUsedAt) {
     return formatDateTime(token.lastUsedAt);
   }

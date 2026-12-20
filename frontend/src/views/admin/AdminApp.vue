@@ -264,11 +264,11 @@ watch(
 
 onMounted(() => {
   parseAdminLocation();
-  syncViewport();
   if (typeof window.matchMedia === "function") {
     mediaQuery = window.matchMedia(MOBILE_QUERY);
     mediaQuery.addEventListener?.("change", syncViewport);
   }
+  syncViewport();
   window.addEventListener("hashchange", onHashChange);
   document.addEventListener("click", onDocumentClick);
   document.addEventListener("keydown", onKeydown);
